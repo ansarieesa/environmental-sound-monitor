@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+settings.json
+settings.tmp
+# dataset and large generated files
+UrbanSound8K*/
+*.npz
+*.pth
+*.onnx
+*.onnx.data
+final_model*/
+report_assets/

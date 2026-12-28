@@ -1,0 +1,14 @@
+# Training, notebooks and ONNX export
+numpy
+pandas
+librosa
+soundfile
+torch
+torchvision
+scikit-learn
+matplotlib
+seaborn
+tqdm
+jupyter
+onnx
+onnxscript

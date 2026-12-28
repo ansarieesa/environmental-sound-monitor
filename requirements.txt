@@ -1,0 +1,9 @@
+# Run on the Raspberry Pi (src/main.py)
+numpy
+scipy
+librosa
+onnxruntime
+fastapi
+uvicorn
+pydantic
+gpiozero
